@@ -70,7 +70,7 @@ dependencies {
   testPlugins "org.jenkins-ci.plugins:cloudbees-folder:6.858.v898218f3609d"
   testPlugins 'org.jenkins-ci.plugins:build-user-vars-plugin:166.v52976843b_435'
   testPlugins 'org.jenkins-ci.plugins:compact-columns:1.199.v61a_f51712072'
-  testPlugins 'org.jenkins-ci.plugins:extra-columns:1.26'
+  testPlugins 'org.jenkins-ci.plugins:extra-columns:1.29'
   testPlugins 'org.jenkins-ci.plugins:git:5.2.2'
   testPlugins 'org.jenkins-ci.plugins:junit:1265.v65b_14fa_f12f0'
   testPlugins 'org.jenkins-ci.plugins:mailer:472.vf7c289a_4b_420'
